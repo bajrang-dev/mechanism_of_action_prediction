@@ -8,3 +8,7 @@ wheels/
 
 # Virtual environments
 .venv
+
+# Local microscopy database and SQLite sidecar files
+images_1080.sqlite
+images_1080.sqlite-*
