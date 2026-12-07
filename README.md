@@ -76,7 +76,7 @@ Copy `data_tables/` into `data_raw/` and copy the contents of `processed_/` into
         └── transformer_fusion.pt       # Copy the bundled checkpoint
 ```
 
-Run `python -m jupyterlab` and open [results.ipynb](code/results.ipynb). It evaluates the Transformer checkpoint and reads the saved test results for the other image models. You can run it on a CPU.
+Open [results.ipynb](code/results.ipynb) to view the recorded scores. To recompute test scores for the checkpoints in `processed/models/`, run `python -m jupyterlab` and execute the notebook's **Evaluate checkpoints** section. It supports CPU and CUDA.
 
 <details>
 <summary>Rebuild the data or rerun training</summary>
